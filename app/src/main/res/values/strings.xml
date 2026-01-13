@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BMI_Classifier</string>
+    <string name= "weight"> Enter your weight (in kilograms)</string>
+    <string name= "height"> Enter your height (in metres)</string>
+    <string name= "BMI">Body Mass Index(BMI)</string>
+    <string name= "Result">Result:</string>
+    <string name="bmi_classifier">BMI Classifier</string>
+    <string name="invalid_input">Invalid input. Please enter numbers only.</string>
+    <string name="height_cannot_be_zero">Height cannot be zero.</string>
+    <string name="please_enter_both_weight_and_height">Please enter both weight and height.</string>
+
+</resources>
