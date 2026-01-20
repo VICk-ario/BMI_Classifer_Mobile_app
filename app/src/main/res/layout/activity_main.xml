@@ -67,7 +67,9 @@
         android:id="@+id/textView2"
         android:layout_width="252dp"
         android:layout_height="46dp"
-        android:background="@color/black"
+
+        android:background="@drawable/rounded_black_bg"
+
         android:text="@string/bmi_classifier"
         android:textAlignment="center"
         android:textColor="@color/white"
